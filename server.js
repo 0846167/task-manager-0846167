@@ -8,8 +8,8 @@ const app = express();
 // ============ Supabase 配置 ============
 // 请在 Supabase 项目 → Project Settings → API 中复制以下两项，替换下面的占位符；
 // 也可以改为在 Vercel 的 Environment Variables 中配置同名环境变量。
-const SUPABASE_URL = process.env.SUPABASE_URL || '在这里填写你的 SUPABASE_URL';
-const SUPABASE_ANON_KEY = process.env.SUPABASE_ANON_KEY || '在这里填写你的 SUPABASE_ANON_KEY';
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://quzuvdamtxcrapezggds.supabase.co';
+const SUPABASE_ANON_KEY = process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF1enV2ZGFtdHhjcmFwZXpnZ2RzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg1OTM3NjUsImV4cCI6MjExNDE2OTc2NX0.3PD_yDPMQKEJRoVU-Et-wtwev2OEDxpm6IcqE-r0U80';
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
